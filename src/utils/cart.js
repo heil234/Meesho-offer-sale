@@ -10,7 +10,8 @@ export const resolveCartLines = (items) =>
 export function computeTotals(lines) {
   const mrp = lines.reduce((sum, l) => sum + l.product.originalPrice * l.qty, 0);
   const subtotal = lines.reduce((sum, l) => sum + l.product.price * l.qty, 0);
-  const delivery = lines.length === 0 || subtotal >= FREE_DELIVERY_THRESHOLD ? 0 : DELIVERY_FEE;
+  // Delivery is free for every order, regardless of cart value.
+  const delivery = 0;
   return {
     count: lines.reduce((sum, l) => sum + l.qty, 0),
     mrp,

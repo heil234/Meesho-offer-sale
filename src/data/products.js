@@ -88,7 +88,8 @@ export const products = activeSeeds.map((seed, index) => {
     // were generated from a different catalogue and showed unrelated outfits.
     images: [1, 2, 3].map((v) => `/assets/products/${productId}-${v}.${imageExt}`),
     sizes: sizesFor(seed),
-    freeDelivery: seed.freeDelivery ?? (isWomenEthnic || isWomenWestern || isMen || seed.price >= 299 || index % 3 !== 0),
+    // Delivery is free for every product across the catalogue.
+    freeDelivery: true,
     offerText: seed.offerText ?? null,
     deliveryDays: 3 + Math.floor(seeded(index) * 4),
     shortDescription: `${seed.colorName} · ${seed.material}`,
