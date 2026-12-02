@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F4F6"/><stop offset="1" stop-color="#e2dbd9"/></linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#a7948d" stop-opacity=".7"/><stop offset="1" stop-color="#6D4C41" stop-opacity="0"/></radialGradient>
+  <pattern id="pat" width="24" height="24" patternUnits="userSpaceOnUse"></pattern>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/><circle cx="340" cy="70" r="46" fill="#c5b7b3" opacity=".6"/><circle cx="56" cy="440" r="30" fill="#e3dbd9" opacity=".5"/>
+<ellipse cx="200" cy="462" rx="150" ry="14" fill="#000" opacity=".07"/>
+<g transform="translate(200 250) scale(.82) rotate(-6) translate(-200 -250)"><path d="M138 204 Q138 108 200 108 Q262 108 262 204" fill="none" stroke="#47312a" stroke-width="16" stroke-linecap="round"/>
+    <path d="M88 200 L312 200 L334 410 Q334 432 312 432 L88 432 Q66 432 66 410 Z" fill="#6D4C41"/><path d="M88 200 L312 200 L334 410 Q334 432 312 432 L88 432 Q66 432 66 410 Z" fill="url(#sh)"/>
+    <path d="M88 200 L312 200 L318 270 Q200 300 82 270 Z" fill="#5d4137"/>
+    <rect x="184" y="268" width="32" height="28" rx="6" fill="#D4AF37"/><path d="M96 410 L304 410" stroke="#D7CCC8" stroke-width="3" stroke-dasharray="6 6"/></g></svg>

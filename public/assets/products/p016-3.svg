@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F4F6"/><stop offset="1" stop-color="#d4d6d7"/></linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#7d8488" stop-opacity=".7"/><stop offset="1" stop-color="#263238" stop-opacity="0"/></radialGradient>
+  <pattern id="pat" width="24" height="24" patternUnits="userSpaceOnUse"></pattern>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/><circle cx="340" cy="70" r="46" fill="#a8adaf" opacity=".6"/><circle cx="56" cy="440" r="30" fill="#a1b1ba" opacity=".5"/>
+<ellipse cx="200" cy="462" rx="150" ry="14" fill="#000" opacity=".07"/>
+<g transform="translate(200 250) scale(.82) rotate(-6) translate(-200 -250)"><path d="M125 60 L275 60 L296 446 L214 446 L200 172 L186 446 L104 446 Z" fill="#263238"/><path d="M125 60 L275 60 L296 446 L214 446 L200 172 L186 446 L104 446 Z" fill="url(#pat)"/><path d="M125 60 L275 60 L296 446 L214 446 L200 172 L186 446 L104 446 Z" fill="url(#sh)"/><rect x="125" y="60" width="150" height="26" fill="#1e282d"/>
+       <circle cx="200" cy="73" r="5" fill="#78909C"/>
+       <path d="M140 90 Q150 128 182 128 M260 90 Q250 128 218 128" fill="none" stroke="#78909C" stroke-width="3" stroke-dasharray="6 5"/>
+       <path d="M124 110 L112 430 M276 110 L288 430" stroke="#78909C" stroke-width="3" stroke-dasharray="6 6" opacity=".7"/></g></svg>

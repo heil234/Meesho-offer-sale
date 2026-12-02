@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes coupon-particle-fall {
+  0% {
+    transform: translate3d(0, -48px, 0) rotate(0deg) scale(0.75);
+    opacity: 0;
+  }
+  8% { opacity: 0.85; }
+  85% { opacity: 0.75; }
+  100% {
+    transform: translate3d(34px, 220px, 0) rotate(720deg) scale(1);
+    opacity: 0;
+  }
+}
+
+.coupon-particle {
+  animation-name: coupon-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes bonus-offer-countdown-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+.bonus-offer-countdown-pulse {
+  display: inline-block;
+  transform-origin: center;
+  animation: bonus-offer-countdown-pulse 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coupon-particle { animation: none; opacity: 0.35; }
+}
+
+/* ---------- Design tokens (RGB triplets so Tailwind can apply alpha) ---------- */
+@layer base {
+  :root {
+    --c-primary: 139 42 134;
+    --c-primary-dark: 94 26 99;
+    --c-primary-soft: 248 236 247;
+    --c-secondary: 255 112 67;
+    --c-secondary-soft: 255 240 234;
+    --c-background: 255 255 255;
+    --c-surface: 255 255 255;
+    --c-surface-muted: 246 246 249;
+    --c-text: 53 53 67;
+    --c-text-muted: 102 102 120;
+    --c-text-subtle: 142 142 158;
+    --c-border: 226 226 232;
+    --c-success: 3 141 99;
+    --c-success-soft: 230 246 240;
+    --c-warning: 196 120 0;
+    --c-warning-soft: 255 245 225;
+    --c-error: 214 40 72;
+    --c-error-soft: 253 235 239;
+    --c-info: 30 104 196;
+    --c-info-soft: 232 241 252;
+    --header-h: 64px;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-ink antialiased;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-primary ring-offset-2;
+  }
+
+  img {
+    @apply select-none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ---------- Reusable component classes ---------- */
+@layer components {
+  .container-app {
+    @apply mx-auto w-full max-w-container px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex min-h-[44px] select-none items-center justify-center gap-2 rounded-lg px-5 text-sm font-bold
+      transition duration-150 active:scale-[.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-primary text-white hover:bg-primary-dark;
+  }
+  .btn-outline {
+    @apply btn border border-primary bg-white text-primary hover:bg-primary-soft;
+  }
+  .btn-ghost {
+    @apply btn text-ink-muted hover:bg-surface-muted hover:text-ink;
+  }
+  .btn-sm {
+    @apply min-h-[36px] px-3 text-xs;
+  }
+
+  .icon-btn {
+    @apply inline-flex h-10 w-10 items-center justify-center rounded-full text-ink transition hover:bg-surface-muted;
+  }
+
+  .card {
+    @apply rounded-card border border-line bg-surface;
+  }
+
+  .chip {
+    @apply inline-flex min-h-[36px] items-center gap-1.5 whitespace-nowrap rounded-full border border-line bg-white px-3.5 text-sm font-semibold text-ink-muted transition hover:border-primary hover:text-primary;
+  }
+  .chip-active {
+    @apply border-primary bg-primary-soft text-primary;
+  }
+
+  .input {
+    @apply h-11 w-full rounded-lg border border-line bg-white px-3.5 text-sm text-ink placeholder:text-ink-subtle
+      transition focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20;
+  }
+
+  .section-title {
+    @apply text-lg font-extrabold text-ink sm:text-xl lg:text-2xl;
+  }
+
+  .skeleton {
+    @apply relative overflow-hidden bg-surface-muted;
+  }
+  .skeleton::after {
+    content: '';
+    @apply absolute inset-0 -translate-x-full animate-shimmer bg-gradient-to-r from-transparent via-white/70 to-transparent;
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}

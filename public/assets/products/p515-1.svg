@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f3ef"/><stop offset="1" stop-color="#efe5dc"/></linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#d4b9a1" stop-opacity=".7"/><stop offset="1" stop-color="#B88A62" stop-opacity="0"/></radialGradient>
+  <pattern id="pat" width="24" height="24" patternUnits="userSpaceOnUse"></pattern>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<ellipse cx="200" cy="462" rx="150" ry="14" fill="#000" opacity=".07"/>
+<g transform=""><path d="M68 338 Q186 330 262 298 L334 298 L334 322 L304 322 L304 402 L272 402 L266 336 Q172 368 68 368 Z" fill="#F2E2D1"/>
+    <path d="M84 336 Q120 270 170 258 Q150 300 132 334 Z" fill="#B88A62"/><path d="M180 326 Q214 240 266 230 Q284 260 262 298 Q226 318 180 326 Z" fill="#B88A62"/>
+    <path d="M262 232 Q292 214 316 240" fill="none" stroke="#B88A62" stroke-width="12" stroke-linecap="round"/><circle cx="318" cy="244" r="7" fill="#D4AF37"/></g></svg>

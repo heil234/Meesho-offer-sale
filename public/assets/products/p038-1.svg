@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf6f4"/><stop offset="1" stop-color="#faeae7"/></linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#f1c6bc" stop-opacity=".7"/><stop offset="1" stop-color="#E8A090" stop-opacity="0"/></radialGradient>
+  <pattern id="pat" width="24" height="24" patternUnits="userSpaceOnUse"></pattern>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<ellipse cx="200" cy="462" rx="150" ry="14" fill="#000" opacity=".07"/>
+<g transform=""><ellipse cx="200" cy="178" rx="122" ry="42" fill="none" stroke="#E8A090" stroke-width="18"/>
+      <ellipse cx="200" cy="172" rx="118" ry="38" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".7"/><ellipse cx="200" cy="230" rx="122" ry="42" fill="none" stroke="#cc8d7f" stroke-width="18"/>
+      <ellipse cx="200" cy="224" rx="118" ry="38" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".7"/><ellipse cx="200" cy="282" rx="122" ry="42" fill="none" stroke="#E8A090" stroke-width="18"/>
+      <ellipse cx="200" cy="276" rx="118" ry="38" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".7"/><ellipse cx="200" cy="334" rx="122" ry="42" fill="none" stroke="#cc8d7f" stroke-width="18"/>
+      <ellipse cx="200" cy="328" rx="118" ry="38" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".7"/></g></svg>

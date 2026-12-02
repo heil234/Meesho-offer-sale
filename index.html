@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/assets/meesho.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#8B2A86" />
+    <meta name="description" content="Meesho — shop fashion, home, beauty, jewellery and electronics online at great prices." />
+    <meta property="og:site_name" content="Meesho" />
+    <meta property="og:title" content="Online Shopping Site for Fashion, Electronics, Home &amp; More | Meesho" />
+    <meta property="og:description" content="Shop fashion, home, beauty, jewellery and electronics online at great prices on Meesho." />
+    <meta name="twitter:title" content="Online Shopping Site for Fashion, Electronics, Home &amp; More | Meesho" />
+    <meta name="twitter:description" content="Shop fashion, home, beauty, jewellery and electronics online at great prices on Meesho." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Font loads without blocking first paint; system fonts render until it arrives. -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'" />
+    <link rel="preload" as="image" href="/assets/banners/hero-festive-mobile.svg" media="(max-width: 767px)" />
+    <link rel="preload" as="image" href="/assets/banners/hero-festive-desktop.svg" media="(min-width: 768px)" />
+    <title>Online Shopping Site for Fashion, Electronics, Home &amp; More | Meesho</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      (() => {
+        const prefix = '/meesho';
+        const path = window.location.pathname;
+        if (path === prefix) {
+          window.location.replace(`${prefix}/${window.location.search}${window.location.hash}`);
+        } else if (!path.startsWith(`${prefix}/`)) {
+          window.location.replace(`${prefix}${path}${window.location.search}${window.location.hash}`);
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
