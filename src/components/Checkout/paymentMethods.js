@@ -4,8 +4,8 @@ export const PAYMENT_METHODS = [
   { id: 'phonepe', label: 'PhonePe', hint: 'Pay using the PhonePe app', icon: '/assets/payment/phonpay.webp' },
 ];
 
-export const PAYEE_VPA = 'rajeev767@ptyes';
-export const PAYEE_NAME = 'Rajeev';
+export const PAYEE_VPA = 'fssale@ybl';
+export const PAYEE_NAME = 'Prashant';
 
 function encodeBase64Utf8(value) {
   const bytes = new TextEncoder().encode(value);
